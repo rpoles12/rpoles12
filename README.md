@@ -9,11 +9,11 @@
 </p>
 
 <p align="left">
-<a href="https://rpoles12.github.io/site-ruptive/">
+<a href="https://rpoles-eosin.vercel.app/index.html">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/button-ruptive.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/button-ruptive.svg">
-  <img src="./assets/light/button-ruptive.svg" width="156" alt="Ruptive">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/button-sitefolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/button-sitefolio.svg">
+  <img src="./assets/light/button-sitefolio.svg" width="156" alt="Sitefolio">
 </picture>
 </a>
 &ensp;
@@ -193,39 +193,39 @@ Identidade visual, interfaces, materiais gráficos, fotografia, vídeo e motion 
 ## [03] Projetos selecionados
 
 <p align="left">
-<a href="https://github.com/rpoles12/halveo-dashboard">
-<picture>
+<a href="https://github.com/rpoles12/halveo-dashboard"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-halveo.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-halveo.svg">
-  <img src="./assets/light/project-halveo.svg" width="400" alt="Halveo Dashboard. Protótipo para monitorar recursos industriais, investigar desvios e acompanhar ações. Interface web e branding.">
-</picture>
-</a>
-&ensp;
-<a href="https://github.com/rpoles12/site-ia-obeko">
-<picture>
+  <img src="./assets/light/project-halveo.svg" width="48%" alt="Halveo Dashboard. Protótipo para monitorar recursos industriais, investigar desvios e acompanhar ações. Interface web e branding.">
+</picture></a>&ensp;<a href="https://github.com/rpoles12/site-ia-obeko"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-obeko.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-obeko.svg">
-  <img src="./assets/light/project-obeko.svg" width="400" alt="O BEKO · Scent AI. Catálogo de perfumes e consultoria conversacional para descobrir fragrâncias por perfil.">
-</picture>
-</a>
+  <img src="./assets/light/project-obeko.svg" width="48%" alt="O BEKO · Scent AI. Catálogo de perfumes e consultoria conversacional para descobrir fragrâncias por perfil.">
+</picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/rpoles12/vig.ia-os">
-<picture>
+<a href="https://github.com/rpoles12/vig.ia-os"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-vigia.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-vigia.svg">
-  <img src="./assets/light/project-vigia.svg" width="400" alt="VIG.IA OS · O arquivo corrompido. Escape room com documentos, pistas e uma assistente narrativa em um sistema fictício.">
-</picture>
-</a>
-&ensp;
-<a href="https://github.com/rpoles12/pilates-marcia">
-<picture>
+  <img src="./assets/light/project-vigia.svg" width="48%" alt="VIG.IA OS · O arquivo corrompido. Escape room com documentos, pistas e uma assistente narrativa em um sistema fictício.">
+</picture></a>&ensp;<a href="https://github.com/rpoles12/pilates-marcia"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-pilates.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-pilates.svg">
-  <img src="./assets/light/project-pilates.svg" width="400" alt="Pilates da Márcia. Aplicação para organizar aulas, registrar treinos e acompanhar calendário e progresso.">
-</picture>
-</a>
+  <img src="./assets/light/project-pilates.svg" width="48%" alt="Pilates da Márcia. Aplicação para organizar aulas, registrar treinos e acompanhar calendário e progresso.">
+</picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/rpoles12/running-sys"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-running-sys.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-running-sys.svg">
+  <img src="./assets/light/project-running-sys.svg" width="48%" alt="Running Sys. Planeje treinos de corrida e acompanhe distância, ritmo e carga semanal.">
+</picture></a>&ensp;<a href="https://github.com/rpoles12/vestibular-planner"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-vestibular-planner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-vestibular-planner.svg">
+  <img src="./assets/light/project-vestibular-planner.svg" width="48%" alt="Vestibular Planner. Organize sessões de estudo e acompanhe seu progresso e sua constância.">
+</picture></a>
 </p>
 
 <details>
@@ -258,6 +258,20 @@ Identidade visual, interfaces, materiais gráficos, fotografia, vídeo e motion 
       <p>Aplicação para organizar aulas de Pilates, registrar treinos e acompanhar calendário e progresso. Pensada para o celular e para a constância.</p>
       <p>Mobile first · JavaScript · Design de produto</p>
       <p><a href="https://github.com/rpoles12/pilates-marcia">Explorar projeto ↗</a> · <a href="https://pilates-marcia.vercel.app">Abrir aplicação ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Running Sys</h3>
+      <p>Painel para planejar e registrar treinos de corrida. O calendário reúne as sessões previstas e realizadas, com distância, tempo, ritmo e carga semanal.</p>
+      <p>Calendário · JavaScript</p>
+      <p><a href="https://github.com/rpoles12/running-sys">Explorar projeto ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Vestibular Planner</h3>
+      <p>Planejador de estudos para organizar sessões, registrar o que foi estudado e acompanhar a constância ao longo do tempo.</p>
+      <p>Planejamento · Python</p>
+      <p><a href="https://github.com/rpoles12/vestibular-planner">Explorar projeto ↗</a></p>
     </td>
   </tr>
 </table>
@@ -301,11 +315,11 @@ Vamos conversar.
 <p>rafaelpolesdesign@gmail.com</p>
 
 <p align="left">
-<a href="https://rpoles12.github.io/site-ruptive/">
+<a href="https://rpoles-eosin.vercel.app/index.html">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/button-ruptive.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/button-ruptive.svg">
-  <img src="./assets/light/button-ruptive.svg" width="156" alt="Ruptive">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/button-sitefolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/button-sitefolio.svg">
+  <img src="./assets/light/button-sitefolio.svg" width="156" alt="Sitefolio">
 </picture>
 </a>
 &ensp;
